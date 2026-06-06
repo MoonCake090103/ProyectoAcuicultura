@@ -1,0 +1,38 @@
+# Base de datos
+*.db
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Executables
+*.exe
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+.DS_Store
+
+
+
+# Otros archivos típicos de Windows/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+*.pyc
+
+# Bases de datos SQLite
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
